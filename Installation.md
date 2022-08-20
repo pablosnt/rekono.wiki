@@ -1,4 +1,4 @@
-### Docker
+## Docker
 
 Execute the following commands in the root directory of the project:
 
@@ -18,7 +18,7 @@ Go to https://127.0.0.1/
 > You can check the details in the [Docker](docker/README.md) documentation. Specially, the [initial user](docker/README.md#initial-rekono-user) documentation
 
 
-### Using Rekono CLI
+## Using Rekono CLI
 
 If your system is Linux, you can use [rekono-cli](https://github.com/pablosnt/rekono-cli) to install Rekono in your system:
 
@@ -42,7 +42,7 @@ Go to http://127.0.0.1:3000/
 > :warning: Docker is advised. Only use that for local and personal usage.  
 
 
-### From Source
+## From Source
 
 1. Install the required technologies:
     - Python 3 & PIP
