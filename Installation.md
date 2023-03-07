@@ -38,7 +38,7 @@ Go to https://127.0.0.1/
     grant all privileges on database rekono to <db username>;
     ```
 
-    > The database credentials should be configured using environment variables or the [config.yaml](https://github.com/pablosnt/rekono/blob/main/config.yaml) file. See the [configuration section](https://github.com/pablosnt/rekono/wiki/Configuration#backend) 
+    > The database credentials should be configured using environment variables or the [config.yaml](https://github.com/pablosnt/rekono/blob/main/config.yaml) file. See [Configuration](https://github.com/pablosnt/rekono/wiki/Configuration#backend) 
 
 4. Install backend requirements:
 

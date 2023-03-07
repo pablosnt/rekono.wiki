@@ -68,4 +68,4 @@ Rekono is based on an API REST that can be used directly to automate operations 
 
 ## Rekono CLI
 
-WIP. See https://github.com/pablosnt/rekono-cli
+WIP. See [Rekono CLI](https://github.com/pablosnt/rekono-cli) repository
