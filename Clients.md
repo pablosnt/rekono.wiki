@@ -30,7 +30,7 @@ Installers for Desktop applications can be generated from source following the n
 
 ### Create and configure Rekono Bot
 
-# TODO: IMAGE
+<img width="912" alt="settings" src="https://user-images.githubusercontent.com/69458381/223550288-e03fdf2f-4957-4538-b77a-c327b5fde0bd.png">
 
 1. Create a new Telegram Bot using [@BotFather](https://t.me/botfather) and following this [guide](https://core.telegram.org/bots#how-do-i-create-a-bot)
 2. Configure the Telegram Token provided by [@BotFather](https://t.me/botfather) in the [Rekono settings page](https://localhost/#/settings)
@@ -42,21 +42,21 @@ Before using Rekono bot, it's needed to link the Telegram chat with a Rekono acc
 
 1. Execute `/start` command to receive a temporal token from the bot
 
-# TODO: IMAGE
+<img width="663" alt="linkbot" src="https://user-images.githubusercontent.com/69458381/223550393-93c5131d-d0b6-40d0-ba45-5b06cbaaacd6.png">
 
 2. Introduce the temporal token in the [Rekono profile page](https://localhost/#/profile)
 
-# TODO: IMAGE
+<img width="480" alt="linkprofile" src="https://user-images.githubusercontent.com/69458381/223550461-7189c310-7f8d-4cc1-9826-5342b4edefc7.png">
 
 3. Now, the Rekono account is linked with the Telegram chat, so that all Rekono Bot features and Telegram notifications are available
 
-# TODO: IMAGE
+<img width="819" alt="notifications" src="https://user-images.githubusercontent.com/69458381/223550599-859c9290-378d-45ca-9c4e-09e4875ea868.png">
 
 ### Usage
 
 After linking a Rekono account with a Telegram chat, the following operations can be executed using the Rekono Bot:
 
-# TODO: IMAGE
+<img width="782" alt="help" src="https://user-images.githubusercontent.com/69458381/223550512-019be8ca-8943-41e6-8e1d-fef5b017aa32.png">
 
 
 
