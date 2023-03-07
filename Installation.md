@@ -4,42 +4,15 @@ Execute the following commands in the root directory of the project:
 
 ```
 docker-compose build
-docker-compose up -d
-```
-
-If you need more than one tool running at the same time, you can set the number of executions-worker instances:
-
-```
 docker-compose up -d --scale executions-worker=5
 ```
 
 Go to https://127.0.0.1/
 
-> You can check the details in the [Docker](https://github.com/pablosnt/rekono/blob/main/docker/README.md) documentation. Specially, the [initial user](https://github.com/pablosnt/rekono/blob/main/docker/README.md#initial-rekono-user) documentation
+> Default credentials are `rekono:rekono`. For security reasons, **password should be changed** the first time you access the account. Moreover default user details can be changed using [environment variables](https://github.com/pablosnt/rekono/wiki/Configuration#docker).
 
+> The number of workers can be changed using `--scale` option. The number of `executions-worker` determines the number of tools that could be executed at the same time.
 
-## Using Rekono CLI
-
-If your system is Linux, you can use [rekono-cli](https://github.com/pablosnt/rekono-cli) to install Rekono in your system:
-
-```
-pip3 install rekono-cli
-rekono install
-```
-
-After that, you can manage the Rekono services using the following commands:
-
-```
-rekono services start
-rekono services stop
-rekono services restart
-```
-
-Go to http://127.0.0.1:3000/
-
-> :warning: Only tested in Kali Linux.  
-
-> :warning: Docker is advised. Only use that for local and personal usage.  
 
 
 ## From Source
@@ -65,7 +38,7 @@ Go to http://127.0.0.1:3000/
     grant all privileges on database rekono to <db username>;
     ```
 
-    > The database credentials should be configured using environment variables (advised) or the `config.yaml` file. See the [configuration section](https://github.com/pablosnt/rekono/wiki/Configuration) 
+    > The database credentials should be configured using environment variables or the [config.yaml](https://github.com/pablosnt/rekono/blob/main/config.yaml) file. See the [configuration section](https://github.com/pablosnt/rekono/wiki/Configuration#backend) 
 
 4. Install backend requirements:
 
@@ -81,9 +54,9 @@ Go to http://127.0.0.1:3000/
     npm install
     ```
   
-6. Configure Rekono following this [guide](https://github.com/pablosnt/rekono/wiki/Configuration)
+6. Configure environment following this [guide](https://github.com/pablosnt/rekono/wiki/Configuration#backend)
 
-7. Initialize the environment:
+7. Initialize the database:
 
     ```
     # pwd: rekono/
@@ -98,11 +71,21 @@ Go to http://127.0.0.1:3000/
         # pwd: rekono/
         python3 manage.py runserver
         ```
-    - Frontend. Only for development environments, for production see the [frontend documentation](https://github.com/pablosnt/rekono/blob/main/rekono/frontend/README.md)
+
+    - Frontend for development environments
         ```
         # pwd: rekono/frontend/
         npm run serve
         ```
+
+    - Frontend for production environments
+        ```
+        # pwd: rekono/frontend/
+        npm install -g serve
+        npm run build
+        serve -s dist
+        ```
+
     - RQ workers
         ```
         # pwd: rekono/
@@ -111,6 +94,7 @@ Go to http://127.0.0.1:3000/
         python3 manage.py rqworker findings-queue
         python3 manage.py rqworker emails-queue
         ```
+
     - Telegram Bot
         ```
         # pwd: rekono/
@@ -118,3 +102,9 @@ Go to http://127.0.0.1:3000/
         ```
 
 9. Go to http://127.0.0.1:3000/
+
+
+
+## Rekono CLI
+
+:warning: Installation and services management features will be removed from [rekono-cli](https://github.com/pablosnt/rekono-cli) in the next release. This installation method has been deprecated because it's difficult to mantain, it's unstable because sometimes some errors occur in some machines and it deploys a debug version of Rekono frontend that is a bad and insecure practice. Rekono will offer new installation method for local environments soon.
