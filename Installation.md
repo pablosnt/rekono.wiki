@@ -15,6 +15,20 @@ Go to https://127.0.0.1/
 
 
 
+### Rekono Desktop
+
+Rekono Desktop is a standalone app with all features, that can be installed and executed locally. It's the best and easiest option for personal and local usage. Execue the following command to install it:
+
+```bash
+wget https://github.com/pablosnt/rekono/releases/download/1.6.0/rekono-desktop_1.6.0_amd64.deb && dpkg -i rekono-desktop_1.6.0_amd64.deb || apt -f install -y
+```
+
+> Default credentials are `rekono:rekono`. For security reasons, **password should be changed** the first time you access the account
+
+> :warning: Rekono Desktop only has been tested in Kali Linux and Parrot OS
+
+
+
 ## From Source
 
 1. Install the required technologies:
@@ -102,9 +116,3 @@ Go to https://127.0.0.1/
         ```
 
 9. Go to http://127.0.0.1:3000/
-
-
-
-## Rekono CLI
-
-:warning: Installation and services management features will be removed from [rekono-cli](https://github.com/pablosnt/rekono-cli) in the next release. This installation method has been deprecated because it's difficult to mantain, it's unstable because sometimes some errors occur in some machines and it deploys a debug version of Rekono frontend that is a bad and insecure practice. Rekono will offer new installation method for local environments soon.

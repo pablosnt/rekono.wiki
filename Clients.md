@@ -1,8 +1,7 @@
-## Rekono Desktop
+## Desktop UI
 
-Rekono Desktop is another alternative to the traditional web application, but it also needs Rekono backend to perform all operations. The backend URL can be configured using the `VUE_APP_DESKTOP_BACKEND_URL` environment variable in the [.env.production](https://github.com/pablosnt/rekono/blob/main/rekono/frontend/.env.production) file (see [frontend configuration](https://github.com/pablosnt/rekono/wiki/Configuration#frontend)). Installers configured to use default [Docker installation](https://github.com/pablosnt/rekono/wiki/Installation#docker) (`https://127.0.0.1`) for Linux, MacOS and Windows are available in [release assets](https://github.com/pablosnt/rekono/releases/latest).
-
-Installers for Desktop applications can be generated from source following the next steps:
+Rekono Desktop UI is another alternative to the traditional web application, but it also needs Rekono backend to perform all operations. The backend URL can be configured using the `VUE_APP_DESKTOP_BACKEND_URL` environment variable in the [.env.production](https://github.com/pablosnt/rekono/blob/main/rekono/frontend/.env.production) file (see [frontend configuration](https://github.com/pablosnt/rekono/wiki/Configuration#frontend)). 
+[Rekono Desktop](https://github.com/pablosnt/rekono/wiki/Installation#rekono-desktop) use this Desktop UI, but you can generate your own Rekono Desktop UI for your own Rekono backend:
 
 1. Configure `VUE_APP_DESKTOP_BACKEND_URL` in [.env.production](https://github.com/pablosnt/rekono/blob/main/rekono/frontend/.env.production) to use the proper Rekono backend
 
@@ -22,7 +21,7 @@ Installers for Desktop applications can be generated from source following the n
 
 4. Get Rekono Desktop installer from `dist_electron` directory, execute it and follow installation steps
 
-> Rekono Desktop installers are also generated using a [GitHub workflow](https://github.com/pablosnt/rekono/actions/workflows/desktop-applications.yml)
+> Desktop UI installers are also generated using a [GitHub workflow](https://github.com/pablosnt/rekono/actions/workflows/desktop-ui.yml)
 
 
 
@@ -68,4 +67,22 @@ Rekono is based on an API REST that can be used directly to automate operations 
 
 ## Rekono CLI
 
-WIP. See [Rekono CLI](https://github.com/pablosnt/rekono-cli) repository
+[Rekono CLI](https://github.com/pablosnt/rekono-cli) is a command line tool that allows the iteraction with Rekono API REST:
+
+TODO: IMAGE
+
+It also can be used as Python 3 library, so that it's possible to create custom Rekono scripts. For example, with the following code it's possible to create a Rekono client to make custom API requests:
+
+```python
+from rekono.client.api import Rekono
+client = Rekono(url='https://127.0.0.1', token='my secret api token')           # Create Rekono client
+response = client.get('/api/tools/1/')                                          # GET request to get tool with ID 1
+```
+
+You can install Rekono CLI easily using PIP:
+
+```bash
+pip3 install rekono-cli
+```
+
+Check all details in [Rekono CLI](https://github.com/pablosnt/rekono-cli) repository.

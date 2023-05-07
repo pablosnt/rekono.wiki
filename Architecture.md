@@ -41,7 +41,7 @@ redis-->tasksWorker & executionsWorker & findingsWorker
 findingsWorker-->integrations
 ```
 
-- [Rekono Desktop](https://github.com/pablosnt/rekono/wiki/Clients#rekono-desktop)
+- [Rekono Desktop](https://github.com/pablosnt/rekono/wiki/Clients#desktop-ui)
 - [Rekono Bot](https://github.com/pablosnt/rekono/wiki/Clients#rekono-bot)
 - [Rekono CLI](https://github.com/pablosnt/rekono/wiki/Clients#rekono-cli)
 - `Nginx`: used in [Docker environments](https://github.com/pablosnt/rekono/wiki/Installation#docker) as reverse proxy

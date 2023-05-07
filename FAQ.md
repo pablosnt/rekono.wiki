@@ -37,15 +37,3 @@ VUE_APP_ROOT_BACKEND_PATH=/<my web root path>
 ```
 
 Finally, it's needed to configure the backend with the environment variable `RKN_ROOT_PATH` or the `rootpath` property (see [Configuration](https://github.com/pablosnt/rekono/wiki/Configuration#backend)), to apply the custom web path in the API REST documentation.
-
-
-
-## Installation via Rekono CLI is not working properly, what can I do?
-
-:warning: Installation and services management features will be removed from [rekono-cli](https://github.com/pablosnt/rekono-cli) in the next release. This installation method has been deprecated because it's difficult to mantain, it's unstable because sometimes some errors occur in some machines and it deploys a debug version of Rekono frontend that is a bad and insecure practice. Rekono will offer new installation method for local environments soon. By the time, check [installation](https://github.com/pablosnt/rekono/wiki/Installation) alternatives.
-
-However, if you want to continue with the CLI installation, you can try the following:
-
-- Execute the failed steps manually in your machine, and retry the installation process
-
-- Change local user used to execute the installation command. Usage of `root` or `no-root` users have implications in the installation paths of dependencies
