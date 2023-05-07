@@ -69,7 +69,7 @@ Rekono is based on an API REST that can be used directly to automate operations 
 
 [Rekono CLI](https://github.com/pablosnt/rekono-cli) is a command line tool that allows the iteraction with Rekono API REST:
 
-TODO: IMAGE
+<img width="507" alt="224380037-19638197-75dc-457c-b5aa-7dcc1f9d1a4d" src="https://user-images.githubusercontent.com/69458381/236675296-f0f6e3f4-f95e-4c77-9af4-30743650a725.png">
 
 It also can be used as Python 3 library, so that it's possible to create custom Rekono scripts. For example, with the following code it's possible to create a Rekono client to make custom API requests:
 
